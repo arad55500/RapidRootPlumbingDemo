@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us | RapidRoot Plumbing</title>
+  <meta name="description" content="Contact RapidRoot Plumbing for fast, reliable service. Call (555) 123-4567 or fill out our online form. Available 24/7 for emergencies.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container navbar-inner">
+      <a href="index.html" class="navbar-logo" aria-label="RapidRoot Plumbing Home">
+        <svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="2"/><path d="M18 8 L18 20 M14 16 L18 20 L22 16" stroke="#FF8B3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 26 L24 26" stroke="#FF8B3E" stroke-width="2" stroke-linecap="round"/></svg>
+        <span><span class="logo-rapid">Rapid</span>Root</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="service-area.html">Service Area</a>
+        <a href="reviews.html">Reviews</a>
+        <a href="about.html">About</a>
+        <a href="contact.html" class="active">Contact</a>
+      </div>
+      <div class="nav-actions">
+        <a href="tel:+15551234567" class="nav-phone" aria-label="Call us">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          (555) 123-4567
+        </a>
+        <button class="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+        </button>
+        <button class="mobile-toggle" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-nav" aria-hidden="true">
+    <button class="mobile-nav-close" aria-label="Close menu">&times;</button>
+    <a href="index.html">Home</a>
+    <a href="services.html">Services</a>
+    <a href="service-area.html">Service Area</a>
+    <a href="reviews.html">Reviews</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+
+  <!-- PAGE HERO -->
+  <section class="page-hero">
+    <div class="page-hero-bg">
+      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=1600&q=80" alt="Modern kitchen plumbing" loading="eager">
+    </div>
+    <div class="container">
+      <div class="breadcrumb">
+        <a href="index.html">Home</a>
+        <span>/</span>
+        <span>Contact</span>
+      </div>
+      <h1>Contact Us</h1>
+      <p>Have a plumbing issue? Reach out and we'll get back to you fast.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Form -->
+        <div class="reveal-left">
+          <div class="contact-form">
+            <h3 style="font-size: 1.4rem; margin-bottom: 8px;">Request Service</h3>
+            <p style="color: var(--color-text-secondary); margin-bottom: 28px; font-size: 0.95rem;">Fill out the form below and we'll contact you within 30 minutes during business hours.</p>
+
+            <form id="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="first-name">First Name <span class="required">*</span></label>
+                  <input type="text" id="first-name" name="first-name" placeholder="John" required>
+                  <div class="error-msg"></div>
+                </div>
+                <div class="form-group">
+                  <label for="last-name">Last Name <span class="required">*</span></label>
+                  <input type="text" id="last-name" name="last-name" placeholder="Doe" required>
+                  <div class="error-msg"></div>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="email">Email <span class="required">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="john@example.com" required>
+                  <div class="error-msg"></div>
+                </div>
+                <div class="form-group">
+                  <label for="phone">Phone <span class="required">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="(555) 000-0000" required>
+                  <div class="error-msg"></div>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="service-type">Service Needed <span class="required">*</span></label>
+                <select id="service-type" name="service-type" required>
+                  <option value="">Select a service...</option>
+                  <option value="drain-cleaning">Drain Cleaning</option>
+                  <option value="water-heater">Water Heater Installation/Repair</option>
+                  <option value="leak-repair">Leak Detection &amp; Repair</option>
+                  <option value="sewer-service">Sewer Service</option>
+                  <option value="emergency">Emergency Plumbing</option>
+                  <option value="repiping">Repiping</option>
+                  <option value="fixture">Fixture Installation</option>
+                  <option value="commercial">Commercial Plumbing</option>
+                  <option value="other">Other</option>
+                </select>
+                <div class="error-msg"></div>
+              </div>
+
+              <div class="form-group">
+                <label for="preferred-time">Preferred Time</label>
+                <select id="preferred-time" name="preferred-time">
+                  <option value="">Select preferred time...</option>
+                  <option value="morning">Morning (8AM - 12PM)</option>
+                  <option value="afternoon">Afternoon (12PM - 5PM)</option>
+                  <option value="evening">Evening (5PM - 8PM)</option>
+                  <option value="asap">ASAP — Emergency</option>
+                  <option value="flexible">I'm Flexible</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Describe Your Issue <span class="required">*</span></label>
+                <textarea id="message" name="message" placeholder="Please describe the plumbing issue you're experiencing..." required></textarea>
+                <div class="error-msg"></div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width: 100%;">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" width="20" height="20"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                Submit Request
+              </button>
+            </form>
+
+            <div class="form-success">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 11-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+              <h3>Request Submitted!</h3>
+              <p>Thank you! We'll contact you within 30 minutes during business hours. For emergencies, call us directly at <strong>(555) 123-4567</strong>.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Info -->
+        <div class="contact-info reveal-right">
+          <div class="contact-info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+            </div>
+            <div>
+              <h4>Phone</h4>
+              <p><a href="tel:+15551234567" style="color: var(--color-accent); font-weight: 600;">(555) 123-4567</a></p>
+              <p>Available 24/7 for emergencies</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div>
+              <h4>Email</h4>
+              <p><a href="mailto:info@rapidrootplumbing.com" style="color: var(--color-accent);">info@rapidrootplumbing.com</a></p>
+              <p>We respond within 2 hours</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            </div>
+            <div>
+              <h4>Office</h4>
+              <p>123 Main Street, Suite 100</p>
+              <p>Anytown, ST 12345</p>
+            </div>
+          </div>
+
+          <div class="contact-info-item">
+            <div class="info-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+            </div>
+            <div>
+              <h4>Business Hours</h4>
+              <p>Mon - Fri: 7:00 AM — 7:00 PM</p>
+              <p>Sat: 8:00 AM — 5:00 PM</p>
+              <p>Sun: Emergency calls only</p>
+              <p style="color: var(--color-accent); font-weight: 600; margin-top: 4px;">24/7 Emergency Service Available</p>
+            </div>
+          </div>
+
+          <!-- Service vehicle / office image -->
+          <div style="margin-top: 12px; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--color-border); aspect-ratio: 16/9; position: relative;">
+            <img src="https://images.unsplash.com/photo-1621905252507-b35492cc74b4?w=800&q=80" alt="RapidRoot Plumbing service van" loading="lazy" style="width: 100%; height: 100%; object-fit: cover;">
+            <div style="position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(to top, rgba(11,36,71,0.8), transparent); padding: 20px; color: white;">
+              <p style="font-weight: 600; font-size: 0.95rem;">RapidRoot Plumbing HQ</p>
+              <p style="font-size: 0.85rem; opacity: 0.8;">123 Main St, Suite 100, Anytown, ST 12345</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- EMERGENCY FLOATING BUTTON -->
+  <a href="tel:+15551234567" class="emergency-float" aria-label="Emergency call">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+    Emergency? Call Now
+  </a>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="navbar-logo">
+            <svg viewBox="0 0 36 36" fill="none"><circle cx="18" cy="18" r="16" stroke="currentColor" stroke-width="2"/><path d="M18 8 L18 20 M14 16 L18 20 L22 16" stroke="#FF8B3E" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M12 26 L24 26" stroke="#FF8B3E" stroke-width="2" stroke-linecap="round"/></svg>
+            <span><span class="logo-rapid">Rapid</span>Root</span>
+          </a>
+          <p>Professional plumbing services for residential and commercial clients. Available 24/7 for emergencies.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="service-area.html">Service Area</a>
+            <a href="reviews.html">Reviews</a>
+            <a href="about.html">About Us</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Services</h4>
+          <div class="footer-links">
+            <a href="services.html">Drain Cleaning</a>
+            <a href="services.html">Water Heaters</a>
+            <a href="services.html">Leak Repair</a>
+            <a href="services.html">Sewer Service</a>
+            <a href="services.html">Emergency Plumbing</a>
+            <a href="services.html">Repiping</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="tel:+15551234567">(555) 123-4567</a>
+            <a href="mailto:info@rapidrootplumbing.com">info@rapidrootplumbing.com</a>
+            <a>123 Main Street, Suite 100</a>
+            <a>Anytown, ST 12345</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 RapidRoot Plumbing. All rights reserved.</span>
+        <span>Made by Arad Okanin | <a href="https://aradokanin.com" target="_blank" rel="noopener noreferrer">aradokanin.com</a></span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
