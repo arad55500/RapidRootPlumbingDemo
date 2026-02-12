@@ -2422,6 +2422,7 @@ h1, h2, h3, h4, h5, h6 {
   .hero-stats {
     gap: 28px;
     flex-wrap: wrap;
+    justify-content: center;
   }
 
   .hero-buttons {
@@ -2524,7 +2525,7 @@ h1, h2, h3, h4, h5, h6 {
   .hero-stats {
     flex-direction: column;
     gap: 16px;
-    align-items: flex-start;
+    align-items: center;
   }
 
   .services-grid {
